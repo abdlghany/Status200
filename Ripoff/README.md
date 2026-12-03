@@ -6,7 +6,7 @@
 - [What is RipOff?](#what-is-ripoff)
 - [Screenshots](#screenshots)
 - [Run this website](#run-this-website)
-- [1 hour video demonstration](#video-demo)
+
 ## What is RipOff?
 
 Ripoff is a webshop that was made especially to rip people off and steal their money without sending them the products they ordered.
@@ -151,7 +151,3 @@ doc
 doc.end();
 ```
 
-## Video demo
-
-Click on the image below to watch the video
-[![Ripoff webstop | Status200 Stage2 project video](https://img.youtube.com/vi/mILr_8HvMG4/maxresdefault.jpg)](https://youtu.be/mILr_8HvMG4)
